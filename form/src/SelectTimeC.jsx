@@ -53,7 +53,7 @@ const SelectTime = ({ param, onSelect }) => {
     <label>
       Seleccioná hora</label>
       <select id="timeSelect" name="time" required onChange={handleChange}>
-        <option value=""></option>
+        <option value="" hidden disabled></option>
         {
           data.map((row, i) => (
             <option key={i}>
